@@ -43,6 +43,12 @@ This route allows logged-in users to post answers to a question.
 
 * `POST /questions/:id/answers`
 
+## `/questions/:topicId`
+
+This route allows logged-in users to search for questions by topic/tag.
+
+* `GET /questions/:topicId`
+
 ## `/answers/:id`
 
 This route allows logged-in users to edit and delete their answers.
