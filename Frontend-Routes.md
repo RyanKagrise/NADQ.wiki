@@ -6,26 +6,26 @@
 
 This page displays a log-in form
 
-* `GET /login`
-* `POST /login`
+* `GET users/login`
+* `POST users/login`
 
 ## `/signup`
 
 ### Sign up page
 
 This page displays a sign-up form
-* `GET /signup`
-* `POST /signup`
+* `GET users/signup`
+* `POST users/signup`
 
 ## `/`
 
-This page displays a search bar, a navigation bar with login/signup and logout buttons, and a button on the left labeled "tags" to allow visitors to view all possible question topics/tags.
+This page display a navigation bar with a homepage, ask a question, search bar and logout buttons. on the left are a list of "topics" to allow visitors to view all possible questions related to the topics/tags. In the center of the page will display 3 of the most recently created comments in each topic.
 
 * `GET /` 
 
 ## `/questions`
 
-This page displays a list of the ten most recent questions, as well as a form with which a logged-in user can pose a new question, and a navigation bar with login/signup and logout buttons.
+This page displays a form with which a logged-in user can pose a new question, and a navigation bar with homepage, ask a question, log out buttons and search bar.
 
 * `GET /questions`
 * `POST /questions`
