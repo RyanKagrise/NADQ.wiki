@@ -11,7 +11,6 @@
 
 ## 3. Questions
    *  Logged in users can post dumb questions
-   *  Logged in users can edit and delete their own dumb questions
    *  All users can view a sampling of the most recent dumb questions
 
 ## 4. Answers
